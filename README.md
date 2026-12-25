@@ -17,7 +17,7 @@ a prettier plugin for markdown tables that stay compact and readable. choose how
 
 ## installation
 
-install the plugin alongside prettier:
+install the plugin from [npm](https://www.npmjs.com/package/prettier-plugin-markdown-table-layout) alongside prettier:
 
 ```sh
 # npm
